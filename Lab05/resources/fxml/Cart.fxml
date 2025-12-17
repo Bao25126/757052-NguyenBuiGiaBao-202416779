@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="hust.soict.dsai.aims.screen.CartController">
+
+    <center>
+        <TableView fx:id="tblMedia">
+            <columns>
+                <TableColumn fx:id="colTitle" text="Title" />
+                <TableColumn fx:id="colCategory" text="Category" />
+                <TableColumn fx:id="colCost" text="Cost" />
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER">
+            <Label text="Total:" />
+            <Label fx:id="lblTotal" text="0" />
+            <Button text="Play" onAction="#btnPlayPressed"/>
+            <Button text="Remove" onAction="#btnRemovePressed"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
